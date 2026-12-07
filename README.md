@@ -64,6 +64,8 @@ Point forecasts use the Bradley–Terry logistic probability for the difference 
 
 Run `npm test` to check the implementation against synthetic fixtures generated independently with the pinned Python reference and NumPy. Both upstream MIT notices are in [LICENSES](LICENSES).
 
+To reproduce intermediate fits with the Python reference, submit the games in the same order and give Python the winner as the first player for every game. The solver updates each player's timeline sequentially, so update order can affect a fit that stops before convergence.
+
 To regenerate the fixtures in a Python 3.12 environment:
 
 ```sh

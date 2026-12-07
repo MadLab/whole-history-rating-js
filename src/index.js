@@ -142,8 +142,9 @@ export class WholeHistoryRating {
   }
 
   #record({winner, loser, day}) {
-    const won = ratingDay(this.#player(winner), day);
+    // Match Python's update order when decisive pairs are encoded winner first.
     const lost = ratingDay(this.#player(loser), day);
+    const won = ratingDay(this.#player(winner), day);
     won.opponents.push(lost);
     lost.opponents.push(won);
     won.wins++;

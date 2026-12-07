@@ -35,6 +35,20 @@ for (const example of fixture.cases) {
   });
 }
 
+test("one capped sweep matches Python's winner-first game encoding", () => {
+  const game = {winner: "Winner", loser: "Loser", day: 4};
+  const models = [new WholeHistoryRating().addGame(game), new WholeHistoryRating().addGames([game])];
+  // Python 3.7.1: create_game("Winner", "Loser", "B", 4, 0), then iterate(1).
+  for (const model of models) {
+    const fit = model.fit({maxIterations: 1, tolerance: 1e-10});
+    assert.equal(fit.iterations, 1);
+    assert.equal(fit.converged, false);
+    close(model.history("Loser")[0].logStrength, -0.3333333333333333, 1e-14);
+    close(model.history("Winner")[0].logStrength, 0.27955717958537246, 1e-14);
+    close(model.predict("Winner", "Loser"), 0.6485998848554522, 1e-14);
+  }
+});
+
 test("backfilling games with a warm start agrees with a fresh chronological fit", () => {
   const early = {winner: "c", loser: "a", day: -9};
   const middle = {winner: "a", loser: "c", day: 2};
