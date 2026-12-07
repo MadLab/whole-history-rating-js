@@ -60,7 +60,6 @@ Point forecasts use the Bradley–Terry logistic probability for the difference 
 
 - [Rémi Coulom's Whole-History Rating paper](https://www.remi-coulom.fr/WHR/) and [original MIT-licensed implementation](https://github.com/Remi-Coulom/WHR/tree/93303becb60770bb909cafb76349510f0ed670bf).
 - [Python whole-history-rating 3.7.1](https://github.com/pfmonville/whole_history_rating/tree/83ea2af052818facd8444d57c13d47f776487971), the reference for the neutral, decisive-match fit and predictions.
-- [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/), a rating model comparison site.
 
 Run `npm test` to check the implementation against synthetic fixtures generated independently with the pinned Python reference and NumPy. Both upstream MIT notices are in [LICENSES](LICENSES).
 
@@ -72,3 +71,9 @@ To regenerate the fixtures in a Python 3.12 environment:
 python -m pip install whole-history-rating==3.7.1 numpy==2.3.5
 python test/fixtures/generate.py > test/fixtures/python-3.7.1.json
 ```
+
+## Related projects
+
+See Whole-History Rating’s benchmark results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/?study=rowing#results). For a model that fits one set of comparisons at a time, see [SpringRank in JavaScript](https://github.com/MadLab/springrank-js).
+
+Published by [MadLab](https://madlab.com/).
