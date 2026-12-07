@@ -76,4 +76,6 @@ python test/fixtures/generate.py > test/fixtures/python-3.7.1.json
 
 See Whole-History Rating’s benchmark results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/?study=rowing#results). For a model that fits one set of comparisons at a time, see [SpringRank in JavaScript](https://github.com/MadLab/springrank-js).
 
+[KickScore in JavaScript](https://github.com/MadLab/kickscore-js) also estimates ratings that change over time, using a Gaussian process.
+
 Published by [MadLab](https://madlab.com/).
