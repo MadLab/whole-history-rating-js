@@ -1,0 +1,22 @@
+{
+  "name": "@madlab/whole-history-rating-js",
+  "version": "0.1.0",
+  "description": "Whole-History Rating for dated head-to-head results in JavaScript.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "types": "./src/index.d.ts",
+  "files": ["src", "LICENSES"],
+  "scripts": {"test": "node --test"},
+  "engines": {"node": ">=20"},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MadLab/whole-history-rating-js.git"
+  }
+}

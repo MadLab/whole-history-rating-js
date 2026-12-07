@@ -1,0 +1,2361 @@
+{
+  "schemaVersion": 1,
+  "reference": {
+    "package": "whole-history-rating",
+    "version": "3.7.1",
+    "commit": "83ea2af052818facd8444d57c13d47f776487971",
+    "numpy": "2.3.5"
+  },
+  "options": {
+    "w2": 300,
+    "initialPriorWins": 0.5,
+    "hessianDamping": 1,
+    "pinnedDraw": 0
+  },
+  "fitTolerance": 1e-10,
+  "uncertaintySteps": 4,
+  "cases": [
+    {
+      "name": "one-win",
+      "games": [
+        {
+          "left": "a",
+          "right": "b",
+          "day": 4,
+          "winner": "a"
+        }
+      ],
+      "queries": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "a"
+        ],
+        [
+          "a",
+          "unseen"
+        ],
+        [
+          "new-1",
+          "new-2"
+        ]
+      ],
+      "checkpoints": [
+        {
+          "iterations": 0,
+          "maxGradientNorm": 0.5,
+          "logPosterior": -2.0794415416798357
+        },
+        {
+          "iterations": 1,
+          "maxGradientNorm": 0.28196245787124186,
+          "logPosterior": -1.8427960651029833
+        },
+        {
+          "iterations": 5,
+          "maxGradientNorm": 0.04325238085334304,
+          "logPosterior": -1.727815365248079
+        },
+        {
+          "iterations": 25,
+          "maxGradientNorm": 0.00022624643112401088,
+          "logPosterior": -1.7251350309215234
+        }
+      ],
+      "fit": {
+        "iterations": 125,
+        "maxGradientNorm": 2.1688206786052433e-12,
+        "logPosterior": -1.7251348296070934
+      },
+      "ratings": {
+        "a": [
+          {
+            "day": 4,
+            "naturalRating": 0.7563076126073851,
+            "elo": 131.38408911072383,
+            "variance": 0.7324108837149037
+          }
+        ],
+        "b": [
+          {
+            "day": 4,
+            "naturalRating": -0.7563076126253755,
+            "elo": -131.3840891138491,
+            "variance": 0.7324108837156614
+          }
+        ]
+      },
+      "probabilities": [
+        {
+          "left": "a",
+          "right": "b",
+          "point": 0.8194484597357993,
+          "uncertaintyIntegrated": 0.7710917345005811
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "point": 0.18055154026420075,
+          "uncertaintyIntegrated": 0.228908265499419
+        },
+        {
+          "left": "a",
+          "right": "unseen",
+          "point": 0.6805515402624585,
+          "uncertaintyIntegrated": 0.6601306193403256
+        },
+        {
+          "left": "new-1",
+          "right": "new-2",
+          "point": 0.5,
+          "uncertaintyIntegrated": 0.5
+        }
+      ],
+      "components": [
+        [
+          "a",
+          "b"
+        ]
+      ]
+    },
+    {
+      "name": "same-day",
+      "games": [
+        {
+          "left": "a",
+          "right": "b",
+          "day": 8,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 8,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 8,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 8,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 8,
+          "winner": "b"
+        },
+        {
+          "left": "c",
+          "right": "a",
+          "day": 8,
+          "winner": "a"
+        }
+      ],
+      "queries": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "a",
+          "c"
+        ],
+        [
+          "c",
+          "b"
+        ],
+        [
+          "unseen",
+          "c"
+        ]
+      ],
+      "checkpoints": [
+        {
+          "iterations": 0,
+          "maxGradientNorm": 1.0,
+          "logPosterior": -6.238324625039508
+        },
+        {
+          "iterations": 1,
+          "maxGradientNorm": 0.3614194115647748,
+          "logPosterior": -5.716497519949066
+        },
+        {
+          "iterations": 5,
+          "maxGradientNorm": 0.012628942038877156,
+          "logPosterior": -5.644518858107911
+        },
+        {
+          "iterations": 25,
+          "maxGradientNorm": 0.0004716174155746655,
+          "logPosterior": -5.644155603429302
+        }
+      ],
+      "fit": {
+        "iterations": 125,
+        "maxGradientNorm": 9.074008211484852e-11,
+        "logPosterior": -5.644154845543227
+      },
+      "ratings": {
+        "a": [
+          {
+            "day": 8,
+            "naturalRating": 0.6187067233923653,
+            "elo": 107.48036635429833,
+            "variance": 0.4923214533297403
+          }
+        ],
+        "b": [
+          {
+            "day": 8,
+            "naturalRating": 2.9319747588479985e-10,
+            "elo": 5.093361835389212e-08,
+            "variance": 0.4629435128795682
+          }
+        ],
+        "c": [
+          {
+            "day": 8,
+            "naturalRating": -0.6187067228442977,
+            "elo": -107.48036625908924,
+            "variance": 0.49232145332194516
+          }
+        ]
+      },
+      "probabilities": [
+        {
+          "left": "a",
+          "right": "b",
+          "point": 0.649924355820755,
+          "uncertaintyIntegrated": 0.628204687580263
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "point": 0.7751134662667656,
+          "uncertaintyIntegrated": 0.7413368022411575
+        },
+        {
+          "left": "c",
+          "right": "b",
+          "point": 0.3500756441705247,
+          "uncertaintyIntegrated": 0.3717953124119679
+        },
+        {
+          "left": "unseen",
+          "right": "c",
+          "point": 0.6499243557627663,
+          "uncertaintyIntegrated": 0.637399155799097
+        }
+      ],
+      "components": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ]
+    },
+    {
+      "name": "sparse-reversal",
+      "games": [
+        {
+          "left": "a",
+          "right": "b",
+          "day": 0,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 0,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 0,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 2,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 7,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 17,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 17,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "day": 181,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "day": 182,
+          "winner": "b"
+        },
+        {
+          "left": "c",
+          "right": "a",
+          "day": 182,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "b",
+          "day": 365,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "a",
+          "day": 366,
+          "winner": "b"
+        },
+        {
+          "left": "c",
+          "right": "a",
+          "day": 800,
+          "winner": "c"
+        }
+      ],
+      "queries": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "a",
+          "c"
+        ],
+        [
+          "unseen",
+          "a"
+        ]
+      ],
+      "checkpoints": [
+        {
+          "iterations": 0,
+          "maxGradientNorm": 1.5,
+          "logPosterior": -13.802932808933324
+        },
+        {
+          "iterations": 1,
+          "maxGradientNorm": 0.3929510474364453,
+          "logPosterior": -11.837887239108346
+        },
+        {
+          "iterations": 5,
+          "maxGradientNorm": 0.1161227050618896,
+          "logPosterior": -10.82178387887734
+        },
+        {
+          "iterations": 25,
+          "maxGradientNorm": 0.0030517496896504334,
+          "logPosterior": -10.70762041022197
+        }
+      ],
+      "fit": {
+        "iterations": 675,
+        "maxGradientNorm": 5.8186649942726376e-11,
+        "logPosterior": -10.707300311470918
+      },
+      "ratings": {
+        "a": [
+          {
+            "day": 0,
+            "naturalRating": 0.3687558599517294,
+            "elo": 64.05945405860976,
+            "variance": 0.23935338305174034
+          },
+          {
+            "day": 7,
+            "naturalRating": 0.30361517484783185,
+            "elo": 52.74335802340173,
+            "variance": 0.22810321812648068
+          },
+          {
+            "day": 17,
+            "naturalRating": 0.18020776032898372,
+            "elo": 31.305294362808542,
+            "variance": 0.2501068381273999
+          },
+          {
+            "day": 181,
+            "naturalRating": -1.0858983756412524,
+            "elo": -188.63986897948016,
+            "variance": 0.3000214175302885
+          },
+          {
+            "day": 182,
+            "naturalRating": -1.0913888746182199,
+            "elo": -189.59366634291712,
+            "variance": 0.3001134329075102
+          },
+          {
+            "day": 366,
+            "naturalRating": -1.4793070240746125,
+            "elo": -256.98195103853,
+            "variance": 0.5575239200440889
+          },
+          {
+            "day": 800,
+            "naturalRating": -1.6476992285916323,
+            "elo": -286.23467312543625,
+            "variance": 0.8064343151607112
+          }
+        ],
+        "b": [
+          {
+            "day": 0,
+            "naturalRating": -0.5176455482471806,
+            "elo": -89.9242420742136,
+            "variance": 0.2001917015395588
+          },
+          {
+            "day": 2,
+            "naturalRating": -0.5085572539166477,
+            "elo": -88.3454436431484,
+            "variance": 0.19298661117702268
+          },
+          {
+            "day": 7,
+            "naturalRating": -0.5186060720874242,
+            "elo": -90.09110215563533,
+            "variance": 0.19420170043494636
+          },
+          {
+            "day": 17,
+            "naturalRating": -0.5083544154950412,
+            "elo": -88.31020700025974,
+            "variance": 0.22672631952082908
+          },
+          {
+            "day": 181,
+            "naturalRating": 0.15495191009804013,
+            "elo": 26.917903806379037,
+            "variance": 0.30344891484749104
+          },
+          {
+            "day": 182,
+            "naturalRating": 0.156766800474174,
+            "elo": 27.233182556624737,
+            "variance": 0.3037080524330955
+          },
+          {
+            "day": 365,
+            "naturalRating": 0.0831714739136444,
+            "elo": 14.448364868982406,
+            "variance": 0.3624555110195758
+          },
+          {
+            "day": 366,
+            "naturalRating": 0.08489172425573466,
+            "elo": 14.747202961407199,
+            "variance": 0.3641855693347328
+          }
+        ],
+        "c": [
+          {
+            "day": 0,
+            "naturalRating": 0.1419930400396805,
+            "elo": 24.66671750316029,
+            "variance": 0.2463679662411289
+          },
+          {
+            "day": 2,
+            "naturalRating": 0.1515163700414551,
+            "elo": 26.32108937080605,
+            "variance": 0.24076391587865525
+          },
+          {
+            "day": 17,
+            "naturalRating": 0.32125000703445095,
+            "elo": 55.80684214657715,
+            "variance": 0.2627065591357214
+          },
+          {
+            "day": 182,
+            "naturalRating": 0.9277254269434649,
+            "elo": 161.1624134571541,
+            "variance": 0.4972573615915784
+          },
+          {
+            "day": 365,
+            "naturalRating": 1.3871306527405987,
+            "elo": 240.96927526563908,
+            "variance": 0.5657930917329015
+          },
+          {
+            "day": 800,
+            "naturalRating": 1.5559108582150194,
+            "elo": 270.2894000224543,
+            "variance": 0.806970052265218
+          }
+        ]
+      },
+      "probabilities": [
+        {
+          "left": "a",
+          "right": "b",
+          "point": 0.15025646842232854,
+          "uncertaintyIntegrated": 0.18978551112498168
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "point": 0.1867877600466024,
+          "uncertaintyIntegrated": 0.22699717869480748
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "point": 0.03903009462948792,
+          "uncertaintyIntegrated": 0.06573210135674945
+        },
+        {
+          "left": "unseen",
+          "right": "a",
+          "point": 0.8385798520892663,
+          "uncertaintyIntegrated": 0.8097925455343953
+        }
+      ],
+      "components": [
+        [
+          "a",
+          "b",
+          "c"
+        ]
+      ]
+    },
+    {
+      "name": "dense-timeline",
+      "games": [
+        {
+          "left": "a",
+          "right": "b",
+          "day": 0,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 0,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 0,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 0,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 0,
+          "winner": "f"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 0,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 0,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 0,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 0,
+          "winner": "b"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 0,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 0,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 0,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 0,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 0,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 0,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 1,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 1,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 1,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 1,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 1,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 1,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 1,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 1,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 1,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 1,
+          "winner": "d"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 1,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 1,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 1,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 1,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 1,
+          "winner": "f"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 2,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 2,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 2,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 2,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 2,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 2,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 2,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 2,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 2,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 2,
+          "winner": "d"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 2,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 2,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 2,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 2,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 2,
+          "winner": "f"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 4,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 4,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 4,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 4,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 4,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 4,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 4,
+          "winner": "d"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 4,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 4,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 4,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 4,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 4,
+          "winner": "c"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 4,
+          "winner": "d"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 4,
+          "winner": "f"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 4,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 8,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 8,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 8,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 8,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 8,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 8,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 8,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 8,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 8,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 8,
+          "winner": "d"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 8,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 8,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 8,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 8,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 8,
+          "winner": "f"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 16,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 16,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 16,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 16,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 16,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 16,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 16,
+          "winner": "d"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 16,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 16,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 16,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 16,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 16,
+          "winner": "c"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 16,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 16,
+          "winner": "f"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 16,
+          "winner": "f"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 24,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 24,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 24,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 24,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 24,
+          "winner": "f"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 24,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 24,
+          "winner": "d"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 24,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 24,
+          "winner": "b"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 24,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 24,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 24,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 24,
+          "winner": "d"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 24,
+          "winner": "f"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 24,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 33,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 33,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 33,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 33,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 33,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 33,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 33,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 33,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 33,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 33,
+          "winner": "d"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 33,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 33,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 33,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 33,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 33,
+          "winner": "f"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 47,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 47,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 47,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 47,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 47,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 47,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 47,
+          "winner": "d"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 47,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 47,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 47,
+          "winner": "d"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 47,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 47,
+          "winner": "c"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 47,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 47,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 47,
+          "winner": "f"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 62,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 62,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 62,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 62,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 62,
+          "winner": "f"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 62,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 62,
+          "winner": "d"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 62,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 62,
+          "winner": "b"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 62,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 62,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 62,
+          "winner": "c"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 62,
+          "winner": "d"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 62,
+          "winner": "f"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 62,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 80,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 80,
+          "winner": "c"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 80,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 80,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 80,
+          "winner": "f"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 80,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 80,
+          "winner": "d"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 80,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 80,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 80,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 80,
+          "winner": "e"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 80,
+          "winner": "c"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 80,
+          "winner": "d"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 80,
+          "winner": "f"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 80,
+          "winner": "e"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 121,
+          "winner": "b"
+        },
+        {
+          "left": "a",
+          "right": "c",
+          "day": 121,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "d",
+          "day": 121,
+          "winner": "d"
+        },
+        {
+          "left": "a",
+          "right": "e",
+          "day": 121,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "f",
+          "day": 121,
+          "winner": "a"
+        },
+        {
+          "left": "b",
+          "right": "c",
+          "day": 121,
+          "winner": "c"
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "day": 121,
+          "winner": "b"
+        },
+        {
+          "left": "b",
+          "right": "e",
+          "day": 121,
+          "winner": "e"
+        },
+        {
+          "left": "b",
+          "right": "f",
+          "day": 121,
+          "winner": "f"
+        },
+        {
+          "left": "c",
+          "right": "d",
+          "day": 121,
+          "winner": "d"
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "day": 121,
+          "winner": "c"
+        },
+        {
+          "left": "c",
+          "right": "f",
+          "day": 121,
+          "winner": "f"
+        },
+        {
+          "left": "d",
+          "right": "e",
+          "day": 121,
+          "winner": "e"
+        },
+        {
+          "left": "d",
+          "right": "f",
+          "day": 121,
+          "winner": "d"
+        },
+        {
+          "left": "e",
+          "right": "f",
+          "day": 121,
+          "winner": "f"
+        }
+      ],
+      "queries": [
+        [
+          "a",
+          "f"
+        ],
+        [
+          "b",
+          "d"
+        ],
+        [
+          "c",
+          "e"
+        ],
+        [
+          "f",
+          "e"
+        ],
+        [
+          "e",
+          "unseen"
+        ]
+      ],
+      "checkpoints": [
+        {
+          "iterations": 0,
+          "maxGradientNorm": 1.5,
+          "logPosterior": -98.56942338963226
+        },
+        {
+          "iterations": 1,
+          "maxGradientNorm": 0.3702333472350591,
+          "logPosterior": -95.674018023166
+        },
+        {
+          "iterations": 5,
+          "maxGradientNorm": 0.005900105774609532,
+          "logPosterior": -95.32932770866566
+        },
+        {
+          "iterations": 25,
+          "maxGradientNorm": 0.0008071958885061958,
+          "logPosterior": -95.32873610170385
+        }
+      ],
+      "fit": {
+        "iterations": 1325,
+        "maxGradientNorm": 8.287884267765833e-11,
+        "logPosterior": -95.32814666710621
+      },
+      "ratings": {
+        "a": [
+          {
+            "day": 0,
+            "naturalRating": -0.03211795104322072,
+            "elo": -5.579459563243819,
+            "variance": 0.08509550170843715
+          },
+          {
+            "day": 1,
+            "naturalRating": -0.027703654635624537,
+            "elo": -4.812617734722071,
+            "variance": 0.07917626840003178
+          },
+          {
+            "day": 2,
+            "naturalRating": -0.028670849744294857,
+            "elo": -4.9806367341698055,
+            "variance": 0.0763011091836305
+          },
+          {
+            "day": 4,
+            "naturalRating": -0.021514051686644248,
+            "elo": -3.7373735723563772,
+            "variance": 0.07547464026453259
+          },
+          {
+            "day": 8,
+            "naturalRating": -0.0283563648799169,
+            "elo": -4.92600511767323,
+            "variance": 0.0797234507625111
+          },
+          {
+            "day": 16,
+            "naturalRating": -0.0056255867491117224,
+            "elo": -0.9772645130429096,
+            "variance": 0.08913170994090569
+          },
+          {
+            "day": 24,
+            "naturalRating": -0.023348139922486678,
+            "elo": -4.055987332416392,
+            "variance": 0.09652136071679664
+          },
+          {
+            "day": 33,
+            "naturalRating": -0.0017292098272024055,
+            "elo": -0.3003945144027521,
+            "variance": 0.10667249605093287
+          },
+          {
+            "day": 47,
+            "naturalRating": -0.03827434338134423,
+            "elo": -6.648934451595219,
+            "variance": 0.12115751902471451
+          },
+          {
+            "day": 62,
+            "naturalRating": -0.1609003203262586,
+            "elo": -27.951248501663894,
+            "variance": 0.1357361236902241
+          },
+          {
+            "day": 80,
+            "naturalRating": -0.26135459136242384,
+            "elo": -45.40194273951198,
+            "variance": 0.16462009045645648
+          },
+          {
+            "day": 121,
+            "naturalRating": -0.03553775973512631,
+            "elo": -6.173541180867569,
+            "variance": 0.2587509067181698
+          }
+        ],
+        "b": [
+          {
+            "day": 0,
+            "naturalRating": -0.14930820662000097,
+            "elo": -25.937492095174793,
+            "variance": 0.08544200508691728
+          },
+          {
+            "day": 1,
+            "naturalRating": -0.15686004164250067,
+            "elo": -27.24938020658093,
+            "variance": 0.0795252687327592
+          },
+          {
+            "day": 2,
+            "naturalRating": -0.16176347241530187,
+            "elo": -28.101193377389798,
+            "variance": 0.0766563701797593
+          },
+          {
+            "day": 4,
+            "naturalRating": -0.1862981514921798,
+            "elo": -32.363303672731895,
+            "variance": 0.0758544781886201
+          },
+          {
+            "day": 8,
+            "naturalRating": -0.22649493594563058,
+            "elo": -39.34620034408713,
+            "variance": 0.08018565049827893
+          },
+          {
+            "day": 16,
+            "naturalRating": -0.29381350522203054,
+            "elo": -51.04063361063204,
+            "variance": 0.08987586828427829
+          },
+          {
+            "day": 24,
+            "naturalRating": -0.35590018763770837,
+            "elo": -61.82619503975546,
+            "variance": 0.09766225569343949
+          },
+          {
+            "day": 33,
+            "naturalRating": -0.42795128993718856,
+            "elo": -74.34275349723984,
+            "variance": 0.10837376818176553
+          },
+          {
+            "day": 47,
+            "naturalRating": -0.5578120935089096,
+            "elo": -96.90188565992806,
+            "variance": 0.1239265250509249
+          },
+          {
+            "day": 62,
+            "naturalRating": -0.5933773757582022,
+            "elo": -103.08020799120781,
+            "variance": 0.1391592483321516
+          },
+          {
+            "day": 80,
+            "naturalRating": -0.5196904716189992,
+            "elo": -90.27948164873193,
+            "variance": 0.1681211914911195
+          },
+          {
+            "day": 121,
+            "naturalRating": -0.4537569700188444,
+            "elo": -78.82565928172936,
+            "variance": 0.2644513836016742
+          }
+        ],
+        "c": [
+          {
+            "day": 0,
+            "naturalRating": -0.013866839007471028,
+            "elo": -2.408916664954173,
+            "variance": 0.08509166926566002
+          },
+          {
+            "day": 1,
+            "naturalRating": -0.01907753672917787,
+            "elo": -3.314107571915424,
+            "variance": 0.07917282296699059
+          },
+          {
+            "day": 2,
+            "naturalRating": -0.019600732174784145,
+            "elo": -3.404995929908911,
+            "variance": 0.07629808344243047
+          },
+          {
+            "day": 4,
+            "naturalRating": -0.011286988657172392,
+            "elo": -1.9607507564458255,
+            "variance": 0.07547257277341926
+          },
+          {
+            "day": 8,
+            "naturalRating": -0.015209297435087527,
+            "elo": -2.6421255798735177,
+            "variance": 0.07972354182264059
+          },
+          {
+            "day": 16,
+            "naturalRating": 0.014917325796926877,
+            "elo": 2.591404911343348,
+            "variance": 0.08913988016794841
+          },
+          {
+            "day": 24,
+            "naturalRating": 0.007020319119265225,
+            "elo": 1.2195543418787134,
+            "variance": 0.09654376494481896
+          },
+          {
+            "day": 33,
+            "naturalRating": 0.043733541797117255,
+            "elo": 7.597294350629298,
+            "variance": 0.10673606212353084
+          },
+          {
+            "day": 47,
+            "naturalRating": 0.1792398834985369,
+            "elo": 31.13715693615852,
+            "variance": 0.12137057179136393
+          },
+          {
+            "day": 62,
+            "naturalRating": 0.28870355994319025,
+            "elo": 50.15294519566088,
+            "variance": 0.1360347135336815
+          },
+          {
+            "day": 80,
+            "naturalRating": 0.2263303438997785,
+            "elo": 39.31760777717564,
+            "variance": 0.1645364923065044
+          },
+          {
+            "day": 121,
+            "naturalRating": 0.014431401462205479,
+            "elo": 2.5069912084665433,
+            "variance": 0.25869556710446184
+          }
+        ],
+        "d": [
+          {
+            "day": 0,
+            "naturalRating": -0.15676207320223573,
+            "elo": -27.23236134537784,
+            "variance": 0.0853336036774228
+          },
+          {
+            "day": 1,
+            "naturalRating": -0.15450120989591884,
+            "elo": -26.83960916206945,
+            "variance": 0.07940985876032979
+          },
+          {
+            "day": 2,
+            "naturalRating": -0.15949821928902216,
+            "elo": -27.707678604246848,
+            "variance": 0.07652900762213771
+          },
+          {
+            "day": 4,
+            "naturalRating": -0.16427118095186855,
+            "elo": -28.536826969250832,
+            "variance": 0.07568999707950708
+          },
+          {
+            "day": 8,
+            "naturalRating": -0.16364874625564632,
+            "elo": -28.428698987685053,
+            "variance": 0.07991380540337731
+          },
+          {
+            "day": 16,
+            "naturalRating": -0.14195953593335237,
+            "elo": -24.660897243760527,
+            "variance": 0.0892738124213363
+          },
+          {
+            "day": 24,
+            "naturalRating": -0.017764126468027094,
+            "elo": -3.085944840358268,
+            "variance": 0.09660714327201096
+          },
+          {
+            "day": 33,
+            "naturalRating": 0.07478588080342954,
+            "elo": 12.991638142881511,
+            "variance": 0.10676416931473176
+          },
+          {
+            "day": 47,
+            "naturalRating": 0.16438862226892878,
+            "elo": 28.557228615629512,
+            "variance": 0.121327969130995
+          },
+          {
+            "day": 62,
+            "naturalRating": 0.2214243330994422,
+            "elo": 38.46534640967812,
+            "variance": 0.13591798720230372
+          },
+          {
+            "day": 80,
+            "naturalRating": 0.257668286386762,
+            "elo": 44.761565975695,
+            "variance": 0.16480447458280095
+          },
+          {
+            "day": 121,
+            "naturalRating": 0.28892548539628615,
+            "elo": 50.19149759553025,
+            "variance": 0.260635343606441
+          }
+        ],
+        "e": [
+          {
+            "day": 0,
+            "naturalRating": 0.261608778489169,
+            "elo": 45.44609956611849,
+            "variance": 0.08583252770246212
+          },
+          {
+            "day": 1,
+            "naturalRating": 0.2611438304831663,
+            "elo": 45.365329824766924,
+            "variance": 0.07990283891742023
+          },
+          {
+            "day": 2,
+            "naturalRating": 0.2695012765669307,
+            "elo": 46.81716691156006,
+            "variance": 0.07701554242740641
+          },
+          {
+            "day": 4,
+            "naturalRating": 0.28422027835075553,
+            "elo": 49.374119413095755,
+            "variance": 0.07616614340967012
+          },
+          {
+            "day": 8,
+            "naturalRating": 0.31051198144443287,
+            "elo": 53.94145604246484,
+            "variance": 0.08038030987484629
+          },
+          {
+            "day": 16,
+            "naturalRating": 0.28027247994108684,
+            "elo": 48.68831658710153,
+            "variance": 0.08970567795931511
+          },
+          {
+            "day": 24,
+            "naturalRating": 0.24318534238456385,
+            "elo": 42.24562091094762,
+            "variance": 0.09700931961457641
+          },
+          {
+            "day": 33,
+            "naturalRating": 0.18886204783896107,
+            "elo": 32.8086980869635,
+            "variance": 0.10705968341209088
+          },
+          {
+            "day": 47,
+            "naturalRating": 0.21265146539588092,
+            "elo": 36.94134319602855,
+            "variance": 0.12146714074025093
+          },
+          {
+            "day": 62,
+            "naturalRating": 0.20970527704006,
+            "elo": 36.42953785779629,
+            "variance": 0.135814038544172
+          },
+          {
+            "day": 80,
+            "naturalRating": 0.17092576031818538,
+            "elo": 29.692845808522286,
+            "variance": 0.1642757675827459
+          },
+          {
+            "day": 121,
+            "naturalRating": -0.02013041672616721,
+            "elo": -3.4970115610349373,
+            "variance": 0.2586341330819574
+          }
+        ],
+        "f": [
+          {
+            "day": 0,
+            "naturalRating": 0.09139173325791457,
+            "elo": 15.876370178194477,
+            "variance": 0.08519587644884002
+          },
+          {
+            "day": 1,
+            "naturalRating": 0.0979440542554899,
+            "elo": 17.014624919356788,
+            "variance": 0.07927646407411829
+          },
+          {
+            "day": 2,
+            "naturalRating": 0.10097743885660199,
+            "elo": 17.5415777968581,
+            "variance": 0.07640104710585427
+          },
+          {
+            "day": 4,
+            "naturalRating": 0.10009553617347403,
+            "elo": 17.38837560931484,
+            "variance": 0.07557484078998923
+          },
+          {
+            "day": 8,
+            "naturalRating": 0.12414280469441383,
+            "elo": 21.56581401871081,
+            "variance": 0.07983074551491728
+          },
+          {
+            "day": 16,
+            "naturalRating": 0.14715426358905281,
+            "elo": 25.563313866104895,
+            "variance": 0.08925951904352927
+          },
+          {
+            "day": 24,
+            "naturalRating": 0.14775223377487928,
+            "elo": 25.667191926923735,
+            "variance": 0.09664833932408227
+          },
+          {
+            "day": 33,
+            "naturalRating": 0.12324447041347696,
+            "elo": 21.409757370264646,
+            "variance": 0.10675895853548556
+          },
+          {
+            "day": 47,
+            "naturalRating": 0.04075190661338132,
+            "elo": 7.079331267691256,
+            "variance": 0.12110543109791452
+          },
+          {
+            "day": 62,
+            "naturalRating": 0.03538996672522282,
+            "elo": 6.147866905401586,
+            "variance": 0.13545782184211386
+          },
+          {
+            "day": 80,
+            "naturalRating": 0.12706611296904557,
+            "elo": 22.073644679740685,
+            "variance": 0.16412998533615736
+          },
+          {
+            "day": 121,
+            "naturalRating": 0.20701370006362874,
+            "elo": 35.96196304640352,
+            "variance": 0.2595327144618281
+          }
+        ]
+      },
+      "probabilities": [
+        {
+          "left": "a",
+          "right": "f",
+          "point": 0.43965767969758796,
+          "uncertaintyIntegrated": 0.44527469693097166
+        },
+        {
+          "left": "b",
+          "right": "d",
+          "point": 0.32241784333589746,
+          "uncertaintyIntegrated": 0.33760307895213165
+        },
+        {
+          "left": "c",
+          "right": "e",
+          "point": 0.5086395945506951,
+          "uncertaintyIntegrated": 0.507827441114396
+        },
+        {
+          "left": "f",
+          "right": "e",
+          "point": 0.5565431286912869,
+          "uncertaintyIntegrated": 0.5512732575654983
+        },
+        {
+          "left": "e",
+          "right": "unseen",
+          "point": 0.49496756575996326,
+          "uncertaintyIntegrated": 0.4952232663774057
+        }
+      ],
+      "components": [
+        [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f"
+        ]
+      ]
+    },
+    {
+      "name": "disconnected",
+      "games": [
+        {
+          "left": "a",
+          "right": "b",
+          "day": 1,
+          "winner": "a"
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "day": 3,
+          "winner": "a"
+        },
+        {
+          "left": "x",
+          "right": "y",
+          "day": 2,
+          "winner": "y"
+        },
+        {
+          "left": "x",
+          "right": "y",
+          "day": 20,
+          "winner": "x"
+        },
+        {
+          "left": "x",
+          "right": "y",
+          "day": 20,
+          "winner": "y"
+        }
+      ],
+      "queries": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ],
+        [
+          "a",
+          "b"
+        ],
+        [
+          "x",
+          "y"
+        ]
+      ],
+      "checkpoints": [
+        {
+          "iterations": 0,
+          "maxGradientNorm": 0.5,
+          "logPosterior": -4.275434238186607
+        },
+        {
+          "iterations": 1,
+          "maxGradientNorm": 0.3028245686790424,
+          "logPosterior": -3.6265532261156936
+        },
+        {
+          "iterations": 5,
+          "maxGradientNorm": 0.06662825855541377,
+          "logPosterior": -3.246947872926748
+        },
+        {
+          "iterations": 25,
+          "maxGradientNorm": 0.0011749718411038362,
+          "logPosterior": -3.224698877409053
+        }
+      ],
+      "fit": {
+        "iterations": 225,
+        "maxGradientNorm": 2.12317385894778e-11,
+        "logPosterior": -3.2246717731201366
+      },
+      "ratings": {
+        "a": [
+          {
+            "day": 1,
+            "naturalRating": 1.0112170192995047,
+            "elo": 175.6663885953716,
+            "variance": 0.42052481369847017
+          },
+          {
+            "day": 3,
+            "naturalRating": 1.0135311131959261,
+            "elo": 176.0683878793003,
+            "variance": 0.4221280348679476
+          }
+        ],
+        "b": [
+          {
+            "day": 1,
+            "naturalRating": -1.011217019705294,
+            "elo": -175.66638866586442,
+            "variance": 0.42052481370501793
+          },
+          {
+            "day": 3,
+            "naturalRating": -1.0135311136025051,
+            "elo": -176.0683879499303,
+            "variance": 0.4221280348742162
+          }
+        ],
+        "x": [
+          {
+            "day": 2,
+            "naturalRating": -0.32002911680643276,
+            "elo": -55.59475179096198,
+            "variance": 0.3801913258818539
+          },
+          {
+            "day": 20,
+            "naturalRating": -0.27244885760956866,
+            "elo": -47.329214184272175,
+            "variance": 0.38046654656018736
+          }
+        ],
+        "y": [
+          {
+            "day": 2,
+            "naturalRating": 0.3200291168321524,
+            "elo": 55.59475179542994,
+            "variance": 0.3801913258819977
+          },
+          {
+            "day": 20,
+            "naturalRating": 0.2724488576358834,
+            "elo": 47.329214188843515,
+            "variance": 0.3804665465602776
+          }
+        ]
+      },
+      "probabilities": [
+        {
+          "left": "a",
+          "right": "x",
+          "point": 0.7834659803151252,
+          "uncertaintyIntegrated": 0.7547920579440318
+        },
+        {
+          "left": "b",
+          "right": "y",
+          "point": 0.21653401961143567,
+          "uncertaintyIntegrated": 0.2452079419847161
+        },
+        {
+          "left": "a",
+          "right": "b",
+          "point": 0.8836092861553132,
+          "uncertaintyIntegrated": 0.8564303451098083
+        },
+        {
+          "left": "x",
+          "right": "y",
+          "point": 0.36704898620254284,
+          "uncertaintyIntegrated": 0.38335184996157645
+        }
+      ],
+      "components": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "x",
+          "y"
+        ]
+      ]
+    }
+  ]
+}
