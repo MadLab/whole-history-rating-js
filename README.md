@@ -2,6 +2,8 @@
 
 A dependency-free JavaScript implementation of Rémi Coulom's Whole-History Rating for dated head-to-head results. It fits a strength for each player on each day they played. A player's strength can change over time, and the fit uses the full history of games you give it.
 
+[npm package](https://www.npmjs.com/package/@madlab/whole-history-rating-js) · [Changelog](https://github.com/MadLab/whole-history-rating-js/blob/main/CHANGELOG.md)
+
 ## Install
 
 ```sh
@@ -25,6 +27,8 @@ console.log(fit.converged);
 console.log(rating.predict("Ana", "Lee"));
 console.log(rating.history("Ana"));
 ```
+
+The fit estimates a **78.5%** chance that Ana beats Lee. Her fitted rating is about 224.9 on day 0 and 225.7 on day 7. Both estimates use all three games, including the one on day 7.
 
 ## API
 
@@ -74,8 +78,10 @@ python test/fixtures/generate.py > test/fixtures/python-3.7.1.json
 
 ## Related projects
 
-See Whole-History Rating’s benchmark results in [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/?study=rowing#results). For a model that fits one set of comparisons at a time, see [SpringRank in JavaScript](https://github.com/MadLab/springrank-js).
+- [RaceRank Lab](https://madlab.github.io/RaceRank-Lab/?study=rowing#results) compares Whole-History Rating with other models on rowing results.
+- [KickScore](https://github.com/MadLab/kickscore-js) estimates how skill changes over time using a Gaussian process.
+- [SpringRank](https://github.com/MadLab/springrank-js) fits one set of scores to a network of comparisons.
 
-[KickScore in JavaScript](https://github.com/MadLab/kickscore-js) also estimates ratings that change over time, using a Gaussian process.
+---
 
-Published by [MadLab](https://madlab.com/).
+JavaScript implementation by [Robert Gentel](https://madlab.com/is/robertgentel) with support from [MadLab](https://madlab.com). [MIT license](LICENSE)
