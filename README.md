@@ -5,7 +5,7 @@ A dependency-free JavaScript implementation of Rémi Coulom's Whole-History Rati
 ## Install
 
 ```sh
-npm install github:MadLab/whole-history-rating-js
+npm install @madlab/whole-history-rating-js
 ```
 
 Use `import {WholeHistoryRating} from "@madlab/whole-history-rating-js"` in Node.js 20+ or a browser bundler. For a browser page without a bundler, serve `src/index.js` as a module and import it from its URL.
